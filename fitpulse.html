@@ -919,7 +919,7 @@ td:first-child,th:first-child{padding-left:0;}
 // ============================================================
 // API CONFIGURATION
 // ============================================================
-const API_BASE = 'http://localhost:5000';
+const API_BASE = window.location.origin;
 let authToken = localStorage.getItem('authToken');
 
 // LOCAL STORAGE KEY CONSTANTS
